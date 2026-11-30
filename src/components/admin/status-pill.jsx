@@ -1,0 +1,2 @@
+const styles={Completed:"bg-[#edf5df] text-[#718d30]",Processing:"bg-[#edf2fa] text-[#5877a6]",Pending:"bg-[#fff5df] text-[#a47a27]","Needs review":"bg-[#fff0ed] text-[#c66b57]",Active:"bg-[#edf5df] text-[#718d30]",Draft:"bg-[#f0f1ee] text-[#777e72]",Paid:"bg-[#edf5df] text-[#718d30]",Failed:"bg-[#fff0ed] text-[#c66b57]",Queued:"bg-[#fff5df] text-[#a47a27]"};
+export function StatusPill({children}) {return <span className={`inline-flex rounded-full px-2.5 py-1 text-[10px] font-bold ${styles[children]||"bg-[#f0f1ee] text-[#777e72]"}`}>{children}</span>;}

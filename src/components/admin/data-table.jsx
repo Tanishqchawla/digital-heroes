@@ -1,0 +1,3 @@
+export function DataTable({columns,rows}) {
+ return <div className="overflow-hidden rounded-2xl border border-[#e5e8df] bg-white"><div className="overflow-x-auto"><table className="w-full min-w-[650px] text-left"><thead className="bg-[#f8f9f6]"><tr>{columns.map(c=><th key={c} className="px-5 py-4 text-[9px] font-black uppercase tracking-[.14em] text-[#92988d]">{c}</th>)}</tr></thead><tbody className="divide-y divide-[#edf0e9]">{rows.map((r,i)=><tr key={i} className="hover:bg-[#fbfcf9]">{r.map((v,j)=><td key={j} className="px-5 py-4 text-xs text-[#555d51]">{v}</td>)}</tr>)}</tbody></table></div></div>;
+}
