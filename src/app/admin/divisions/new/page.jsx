@@ -143,20 +143,20 @@ const handleSubmit = async (e) => {
           </div>
 
           {/* Error */}
-          {error && (
+          {/* {error && (
             <div className="mb-5 flex items-start gap-2 rounded-xl border border-red-200 bg-red-50 p-3 text-xs text-red-600">
               <AlertCircle size={16} className="shrink-0" />
               {error}
             </div>
-          )}
+          )} */}
 
           {/* Success */}
-          {success && (
+          {/* {success && (
             <div className="mb-5 flex items-center gap-2 rounded-xl border border-green-200 bg-green-50 p-3 text-xs text-green-700">
               <CheckCircle2 size={16} />
               {success}
             </div>
-          )}
+          )} */}
 
           <div className="space-y-5">
             {/* Name */}
